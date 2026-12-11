@@ -1391,6 +1391,7 @@
 | [0069-sqrtx](https://github.com/deepop-cell/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/deepop-cell/DSA/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/deepop-cell/DSA/tree/master/0096-unique-binary-search-trees) |
+| [0258-add-digits](https://github.com/deepop-cell/DSA/tree/master/0258-add-digits) |
 | [0264-ugly-number-ii](https://github.com/deepop-cell/DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/deepop-cell/DSA/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/deepop-cell/DSA/tree/master/0343-integer-break) |
@@ -1780,6 +1781,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/deepop-cell/DSA/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/deepop-cell/DSA/tree/master/1201-ugly-number-iii) |
 | [1627-graph-connectivity-with-threshold](https://github.com/deepop-cell/DSA/tree/master/1627-graph-connectivity-with-threshold) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/deepop-cell/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -1836,6 +1838,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/deepop-cell/DSA/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/deepop-cell/DSA/tree/master/0059-spiral-matrix-ii) |
+| [0258-add-digits](https://github.com/deepop-cell/DSA/tree/master/0258-add-digits) |
 | [0498-diagonal-traverse](https://github.com/deepop-cell/DSA/tree/master/0498-diagonal-traverse) |
 | [0682-baseball-game](https://github.com/deepop-cell/DSA/tree/master/0682-baseball-game) |
 | [1094-car-pooling](https://github.com/deepop-cell/DSA/tree/master/1094-car-pooling) |
