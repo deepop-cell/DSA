@@ -1,35 +1,37 @@
 class Solution {
 public:
-        void dfs(int node,vector<vector<int>>&adj,vector<bool>&vis){
-            vis[node]=true;
-            for(auto &v:adj[node]){
-                if(!vis[v]){
-                    dfs(v,adj,vis);
-                }
+    void dfs(int node, int &size, vector<vector<int>>&adj,vector<bool>&vis){
+        vis[node]=true;
+        size++;
+        for(auto &v:adj[node]){
+            if(!vis[v]){
+                dfs(v,size,adj,vis);
             }
         }
+    }
     int makeConnected(int n, vector<vector<int>>& connections) {
-        int x=connections.size();
-        vector<bool>vis(n,false);
-        if(x<n-1){
-            return -1;
-        }
+        int comp=0;
         vector<vector<int>>adj(n);
-        for(int i=0;i<x;i++){
-            int u=connections[i][0];
-            int v=connections[i][1];
-            adj[u].push_back(v);
-            adj[v].push_back(u);//undirected graph.u--v
+        for(auto &e:connections){
+            int a=e[0];
+            int b=e[1];
+            adj[a].push_back(b);
+            adj[b].push_back(a);
         }
-        int c=0;
+        vector<bool>vis(n,false);
         for(int i=0;i<n;i++){
             if(!vis[i]){
-                c++;
-                dfs(i,adj,vis);
+                int sz=0;
+                comp++;
+                dfs(i,sz,adj,vis);
             }
-
         }
-        return c-1;
+        //cases when it is not possible 
+        //har comp mai exaclty min ya usse kam connections hee hai ,
+        if(connections.size()<n-1)return -1;
+        if(comp>connections.size()-1)return -1;
+        return comp-1;
+
         
     }
 };
